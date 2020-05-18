@@ -12,3 +12,5 @@ There are currently 4 known patching needs to be done in order for the game to b
 
 **Changing the resolution inside the engine**
 Current state - when opened in IDA inside function sub_429D30 (0x429d30) there is the assumed read from memory (0x04725CB0) that hold the string DD640x480x16 or any other resolution ranging from 640x480 to 1024x768
+
+In address 0x00426FB0 we can see an _sprintf call with the dd%dx%dx value, probably where the resolution string is set.
