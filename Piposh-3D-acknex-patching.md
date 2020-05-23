@@ -15,4 +15,4 @@ Current state - when opened in IDA inside function sub_429D30 (0x429d30) there i
 
 In address 0x00426FB0 we can see a _sprintf call with the dd%dx%dx value, probably where the resolution string is set.
 
-`      _snprintf((char *)v1, 0xCu, "dd%dx%d", *(_DWORD *)(v1 + 20), *(_DWORD *)(v1 + 24));`
+`_snprintf((char *)v1, 0xCu, "dd%dx%d", *(_DWORD *)(v1 + 20), *(_DWORD *)(v1 + 24));`
