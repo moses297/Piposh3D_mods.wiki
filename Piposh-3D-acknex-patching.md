@@ -1,8 +1,8 @@
 Piposh 3D was created using the A5 engine, probably in the freeware version since all of the sources are available.
 
 There are currently 4 known patching needs to be done in order for the game to better support the new mod requirements
-1. Bypass the .WDL change detection (Done)
-2. Bypass the self .exe change detection (Done)
+1. Bypass the .WDL change detection (Done ✅)
+2. Bypass the self .exe change detection (Done ✅)
 3. Change the hard-coded resolution to be any possible resolution (In progress)
 4. Change the amount of allocated ram for the game to more than 40MB (which currently prevents from loading high-res textures)
 
